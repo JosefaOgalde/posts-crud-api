@@ -36,4 +36,3 @@ Cada post contiene:
 
 ##Endpoints disponibles
 
-### Obtener todos los posts
