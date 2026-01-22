@@ -1,0 +1,18 @@
+# .NET build
+bin/
+obj/
+.vs/
+
+# User-specific
+*.user
+*.suo
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+appsettings.Development.json
