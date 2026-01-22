@@ -1,18 +1,8 @@
-# .NET build
-bin/
-obj/
-.vs/
+cat >> .gitignore << 'EOF'
+# .NET build folders
+**/bin/
+**/obj/
 
-# User-specific
-*.user
-*.suo
-
-# Logs
-*.log
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Secrets
-appsettings.Development.json
+# Env files
+**/.env
+EOF

@@ -1,11 +1,39 @@
-## Posts_CRUD
+# Posts CRUD API
 
-Estructura inicial del proyecto:
+API REST desarrollada en **ASP.NET Core (.NET)** que implementa un CRUD completo de posts, utilizando **SQL Server** y **Stored Procedures**.  
+Este proyecto fue creado con fines de **aprendizaje y portafolio**, enfocado en buenas prácticas de backend, estructura de API y conexión a base de datos.
 
-- **backend**: Código del servidor, API, lógica de negocio.
-- **frontend**: Aplicación cliente (por ejemplo, SPA o frontend clásico).
-- **database**: Scripts de base de datos, migraciones, seeds, documentación de modelo de datos.
-- **bug-reports**: Reportes de errores, issues reproducibles, notas de debugging.
+---
 
-Puedes ir completando cada carpeta con su contenido correspondiente a medida que avances en el desarrollo.
+##Tecnologías utilizadas
 
+- C# / ASP.NET Core
+- SQL Server
+- Stored Procedures
+- Swagger (OpenAPI)
+- Git / GitHub
+
+---
+
+##Funcionalidades
+
+La API permite:
+
+- Crear posts
+- Listar todos los posts
+- Obtener un post por ID
+- Eliminar un post por ID
+
+Cada post contiene:
+- Id
+- Title
+- Content
+- Author
+- CreatedAt
+- UpdatedAt
+
+---
+
+##Endpoints disponibles
+
+### Obtener todos los posts
